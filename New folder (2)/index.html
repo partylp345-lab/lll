@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ຂໍ້ຄວາມຈາກໃຈ</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+  <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Background decoration -->
+  <div class="bg-deco">
+    <div class="petal petal-1"></div>
+    <div class="petal petal-2"></div>
+    <div class="petal petal-3"></div>
+    <div class="petal petal-4"></div>
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="hearts-container" id="hearts"></div>
+
+  <!-- Main card -->
+  <div class="wrapper">
+    <div class="card">
+
+      <div class="card-header">
+        <div class="icon-wrap">💌</div>
+        <h1>ຂໍ້ຄວາມຈາກໃຈ</h1>
+        <p class="sub">ສົ່ງດ້ວຍຄວາມຈິງໃຈ ແລະ ຄວາມຮັກໃຄ່</p>
+      </div>
+
+      <div class="card-body">
+        <span class="tag">ຂໍ້ຄວາມສ່ວນຕົວ</span>
+        <p class="hint">
+          ມີສິ່ງສຳຄັນທີ່ຢາກສື່ສານ — ກົດປຸ່ມດ້ານລຸ່ມ
+          ເພື່ອເປີດອ່ານຂໍ້ຄວາມ
+        </p>
+
+        <hr class="divider" />
+
+        <!-- Hidden message -->
+        <div class="message-box" id="msg">
+          <p class="greeting">💛 ສະບາຍດີ…</p>
+          <p>
+            ຂ້ອຍໄດ້ຄິດຫຼາຍກ່ຽວກັບເລື່ອງນີ້ ແລະ ຢາກບອກເຈົ້າດ້ວຍຄວາມຈິງໃຈ…<br><br>
+            ຂ້ອຍຄິດວ່າ ພວກເຮົາຄວນຢຸດຄົບຫາກັນ — ບໍ່ໄດ້ຫມາຍຄວາມວ່າເຈົ້າບໍ່ດີ ເຈົ້າດີຫຼາຍ ແລະ ຂ້ອຍຈະຈື່ຈຳຊ່ວງເວລາດີໆ ຂອງພວກເຮົາສະເໝີ<br><br>
+            ຂ້ອຍຫວັງໃຫ້ເຈົ້າໂຊກດີ ແລະ ໄດ້ພົບຄົນທີ່ຮັກເຈົ້າຢ່າງທີ່ເຈົ້າສົມຄວນ
+          </p>
+          <p class="closing">ຂ້ອຍຈະຈື່ເຈົ້າສະເໝີ 🌸</p>
+        </div>
+
+        <button class="btn" id="btn" onclick="toggleMsg()">
+          <span class="btn-icon" id="btn-icon">📖</span>
+          <span id="btn-text">ກົດເພື່ອອ່ານຂໍ້ຄວາມ</span>
+        </button>
+      </div>
+
+      <div class="card-footer">
+        <p class="footer-line">ສ້າງໂດຍ jimmy</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
